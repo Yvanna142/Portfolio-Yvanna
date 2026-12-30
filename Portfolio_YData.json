@@ -1,0 +1,81 @@
+{
+  "education": [
+    {
+      "school": "Howard Community College (HCC)",
+      "program": "Associate of Arts in Engineering Transfer Pathway",
+      "dates": "2026 – Present",
+      "location": "Columbia, MD",
+      "honors": [
+        "PTK Alpha Chapter (Phi Theta Kappa)",
+        "HCC Honors Program",
+        "Rouse Scholar Honors Program"
+      ],
+      "highlights": [
+        "Coursework: ENES 100 (Engineering Design), ENGT 101 (3D Printing), PHYS 101, MATH 153.",
+        "Focus on hands-on prototyping, CAD modeling, and collaborative engineering leadership."
+      ]
+    },
+    {
+      "school": "HEI (Hautes Études d'Ingénieur) – Junia",
+      "program": "Bachelor's Degree",
+      "dates": "Graduated 2023",
+      "location": "Lille, France",
+      "honors": [],
+      "highlights": [
+        "International engineering foundation and structured technical problem solving."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "ECOCHARGE Kinetic Generator",
+      "category": "Group Work",
+      "role": "Team Member — ENES 100",
+      "tags": ["1:16 Planetary Gearbox", "75F 2S3P Supercap", "ESP32-C3"],
+      "summary": "Hand-cranked emergency power prototype (1,093.5 J max at 5.4V) paired with an interactive EN/FR booth kiosk and live voltage telemetry.",
+      "status": "Presented at HCC Expo (Dec 2026). Next: refine gear tolerances.",
+      "liveUrl": "https://yvanna142.github.io/Night-Presentation-2026/",
+      "presentationUrl": "",
+      "evolutionImages": [
+        { "src": "assets/ecocharge-v1.jpg", "caption": "v1: Early 1:16 planetary concept" },
+        { "src": "assets/ecocharge-v2.jpg", "caption": "v2: Printed assembly & OLED telemetry" }
+      ]
+    },
+    {
+      "title": "Fusion 360 & FreeCAD 3D Model Library",
+      "category": "Personal Work",
+      "role": "Solo Designer",
+      "tags": ["Fusion 360", "FreeCAD", "Bambu Studio", "3D Printing"],
+      "summary": "Growing archive of parametric mechanical parts, assemblies, and functional 3D prints refined through iterative sketching and tolerance checks.",
+      "status": "Ongoing — updated each semester with new CAD models.",
+      "liveUrl": "",
+      "presentationUrl": "",
+      "evolutionImages": [
+        { "src": "assets/cad-sketch.png", "caption": "Step 1: Parametric CAD sketch" },
+        { "src": "assets/cad-final.png", "caption": "Step 2: Sliced & 3D-printed part" }
+      ]
+    },
+    {
+      "title": "Electronics & Instrumentation Study",
+      "category": "Research",
+      "role": "Engineering Student",
+      "tags": ["LTspice", "KiCad", "Arduino Uno R3"],
+      "summary": "Circuit simulations, breadboard prototyping, and microcontroller sensor experiments comparing theoretical models to measured outputs.",
+      "status": "In progress — documenting simulation vs. bench measurements.",
+      "liveUrl": "",
+      "presentationUrl": "",
+      "evolutionImages": []
+    },
+    {
+      "title": "Future Internship / Stage Slot",
+      "category": "Internships",
+      "role": "Your Title Here",
+      "tags": ["Add Skill 1", "Add Skill 2"],
+      "summary": "Ready to drop in your next internship, lab research role, or stage—just add it to Portfolio-YData.json without touching HTML.",
+      "status": "Template ready for upcoming opportunities.",
+      "liveUrl": "",
+      "presentationUrl": "",
+      "evolutionImages": []
+    }
+  ]
+}
